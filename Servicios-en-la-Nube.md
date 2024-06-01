@@ -2,6 +2,22 @@
 ## Concepto
 Es la plataforma mas completa y usada por el mundo de servicio en la nube, con mas de 200 productos globales que permite migrar a la nube toda la infraestructura tecnológica que necesites
 
+## Características
+### Escalabilidad y elasticidad
+Escalar recursos según las necesidades de la empresa.
+Adaptarse a cambios en el crecimiento.
+### Bajo costo
+Precios basados en el uso.
+Sin gastos anticipados ni compromisos a largo plazo.
+### Seguridad
+Protección de datos y aplicaciones.
+Servicios como IAM y KMS.
+### Alcance global
+Desplegar aplicaciones y datos en múltiples regiones.
+Baja latencia y cumplimiento de datos.
+### Amplia gama de servicios
+Más de 200 servicios integrales.
+Computación, almacenamiento, bases de datos, redes, analítica, robótica, aprendizaje automático, etc.
 ## Tipos
 - Software de infraestructura
 - DevOps
