@@ -1,10 +1,10 @@
 # Google Cloud Platform (GCP)
 ## Tipos de Servicios:
-**1. Infraestructura como Servicio (IaaS):**
+1. **Infraestructura como Servicio (IaaS):**
 * **Google Compute Engine (GCE):** Proporciona máquinas virtuales (VMs) escalables y de alto rendimiento.
-**2. Plataforma como Servicio (PaaS):**
+2. **Plataforma como Servicio (PaaS):**
 * **Google App Engine:** Servicio completamente gestionado para desarrollar y alojar aplicaciones web y móviles.
-**3.Software como Servicio (SaaS):**
+3.**Software como Servicio (SaaS):**
 * **Google Workspace:** Conjunto de aplicaciones de productividad y colaboración, como Gmail, Google Drive, Docs, Sheets, y Meet.
 ## Características
 * Escalabilidad: Capacidad para escalar automáticamente recursos según la demanda.
